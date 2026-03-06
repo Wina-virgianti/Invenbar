@@ -1,0 +1,78 @@
+migration_file,raw_line,column_type,column_name,options
+2025_09_22_053502_create_barangs_table.php,"$table->id();",id,,
+2025_09_22_053502_create_barangs_table.php,"$table->string('kode_barang', 50)->unique();",string,kode_barang,"length=50;unique"
+2025_09_22_053502_create_barangs_table.php,"$table->string('nama_barang', 150);",string,nama_barang,"length=150"
+2025_09_22_053502_create_barangs_table.php,"$table->foreignId('kategori_id')",foreignId,kategori_id,
+2025_09_22_053502_create_barangs_table.php,"$table->foreignId('lokasi_id')",foreignId,lokasi_id,
+2025_09_22_053502_create_barangs_table.php,"$table->integer('jumlah')->default(0);",integer,jumlah,"default=0"
+2025_09_22_053502_create_barangs_table.php,"$table->string('satuan', 20);",string,satuan,"length=20"
+2025_09_22_053502_create_barangs_table.php,"$table->enum('kondisi', ['Baik', 'Rusak Ringan', 'Rusak Berat'])->default('Baik');",enum,kondisi,"values=Baik|Rusak Ringan|Rusak Berat;default=Baik"
+2025_09_22_053502_create_barangs_table.php,"$table->date('tanggal_pengadaan');",date,tanggal_pengadaan,
+2025_09_22_053502_create_barangs_table.php,"$table->string('gambar')->nullable();",string,gambar,"nullable"
+2025_09_30_235645_create_peminjamen_table.php,"$table->id();",id,,
+2025_09_30_235645_create_peminjamen_table.php,"$table->unsignedBigInteger('barang_id');",unsignedBigInteger,barang_id,
+2025_09_30_235645_create_peminjamen_table.php,"$table->integer('jumlah');",integer,jumlah,
+2025_09_30_235645_create_peminjamen_table.php,"$table->string('merek');",string,merek,
+2025_09_30_235645_create_peminjamen_table.php,"$table->string('kode_inventaris');",string,kode_inventaris,
+2025_09_30_235645_create_peminjamen_table.php,"$table->string('nama_peminjam');",string,nama_peminjam,
+2025_09_30_235645_create_peminjamen_table.php,"$table->string('devisi_unit');",string,devisi_unit,
+2025_09_30_235645_create_peminjamen_table.php,"$table->date('tanggal_peminjaman');",date,tanggal_peminjaman,
+2025_09_30_235645_create_peminjamen_table.php,"$table->date('tanggal_pengembalian');",date,tanggal_pengembalian,
+2025_09_30_235645_create_peminjamen_table.php,"$table->text('tujuan_peminjaman');",text,tujuan_peminjaman,
+2025_09_30_235645_create_peminjamen_table.php,"$table->string('tanda_tangan_peminjam')->nullable();",string,tanda_tangan_peminjam,"nullable"
+2025_09_30_235645_create_peminjamen_table.php,"$table->string('tanda_tangan_petugas')->nullable();",string,tanda_tangan_petugas,"nullable"
+0001_01_01_000002_create_jobs_table.php,"$table->id();",id,,
+0001_01_01_000002_create_jobs_table.php,"$table->string('queue')->index();",string,queue,"index"
+0001_01_01_000002_create_jobs_table.php,"$table->longText('payload');",longText,payload,
+0001_01_01_000002_create_jobs_table.php,"$table->unsignedTinyInteger('attempts');",unsignedTinyInteger,attempts,
+0001_01_01_000002_create_jobs_table.php,"$table->unsignedInteger('reserved_at')->nullable();",unsignedInteger,reserved_at,"nullable"
+0001_01_01_000002_create_jobs_table.php,"$table->unsignedInteger('available_at');",unsignedInteger,available_at,
+0001_01_01_000002_create_jobs_table.php,"$table->unsignedInteger('created_at');",unsignedInteger,created_at,
+0001_01_01_000002_create_jobs_table.php,"$table->string('id')->primary();",string,id,"primary"
+0001_01_01_000002_create_jobs_table.php,"$table->string('name');",string,name,
+0001_01_01_000002_create_jobs_table.php,"$table->integer('total_jobs');",integer,total_jobs,
+0001_01_01_000002_create_jobs_table.php,"$table->integer('pending_jobs');",integer,pending_jobs,
+0001_01_01_000002_create_jobs_table.php,"$table->integer('failed_jobs');",integer,failed_jobs,
+0001_01_01_000002_create_jobs_table.php,"$table->longText('failed_job_ids');",longText,failed_job_ids,
+0001_01_01_000002_create_jobs_table.php,"$table->mediumText('options')->nullable();",mediumText,options,"nullable"
+0001_01_01_000002_create_jobs_table.php,"$table->integer('cancelled_at')->nullable();",integer,cancelled_at,"nullable"
+0001_01_01_000002_create_jobs_table.php,"$table->integer('created_at');",integer,created_at,
+0001_01_01_000002_create_jobs_table.php,"$table->integer('finished_at')->nullable();",integer,finished_at,"nullable"
+0001_01_01_000001_create_cache_table.php,"$table->string('key')->primary();",string,key,"primary"
+0001_01_01_000001_create_cache_table.php,"$table->mediumText('value');",mediumText,value,
+0001_01_01_000001_create_cache_table.php,"$table->integer('expiration');",integer,expiration,
+2025_09_22_053315_create_kategoris_table.php,"$table->id();",id,,
+2025_09_22_053315_create_kategoris_table.php,"$table->string('nama_kategori', 100);",string,nama_kategori,"length=100"
+2025_09_22_053315_create_kategoris_table.php,"$table->timestamps();",timestamps,,
+2025_09_22_044450_create_permission_tables.php,"$table->bigIncrements('id');",bigIncrements,id,
+2025_09_22_044450_create_permission_tables.php,"$table->string('name');",string,name,
+2025_09_22_044450_create_permission_tables.php,"$table->string('guard_name');",string,guard_name,
+2025_09_22_044450_create_permission_tables.php,"$table->timestamps();",timestamps,,
+2025_10_15_000002_create_pemeliharaan_table.php,"$table->unsignedBigInteger('barang_id');",unsignedBigInteger,barang_id,
+2025_10_15_000002_create_pemeliharaan_table.php,"$table->enum('jenis_pemeliharaan', ['perbaikan', 'perawatan']);",enum,jenis_pemeliharaan,"values=perbaikan|perawatan"
+2025_10_15_000002_create_pemeliharaan_table.php,"$table->string('jenis_kerusakan')->nullable();",string,jenis_kerusakan,"nullable"
+2025_10_15_000002_create_pemeliharaan_table.php,"$table->integer('jumlah_dipelihara');",integer,jumlah_dipelihara,
+2025_10_15_000002_create_pemeliharaan_table.php,"$table->date('tanggal_kirim');",date,tanggal_kirim,
+2025_10_15_000002_create_pemeliharaan_table.php,"$table->text('deskripsi_kerusakan')->nullable();",text,deskripsi_kerusakan,"nullable"
+2025_10_15_000002_create_pemeliharaan_table.php,"$table->string('nama_vendor');",string,nama_vendor,
+2025_10_15_000002_create_pemeliharaan_table.php,"$table->string('kontak_vendor');",string,kontak_vendor,
+2025_10_15_000002_create_pemeliharaan_table.php,"$table->string('estimasi_biaya');",string,estimasi_biaya,
+2025_10_15_000002_create_pemeliharaan_table.php,"$table->string('pic_vendor');",string,pic_vendor,
+2025_10_15_000002_create_pemeliharaan_table.php,"$table->date('tanggal_selesai');",date,tanggal_selesai,
+2025_10_15_000002_create_pemeliharaan_table.php,"$table->text('alamat_vendor');",text,alamat_vendor,
+2025_10_15_000002_create_pemeliharaan_table.php,"$table->timestamps();",timestamps,,
+2025_10_15_000001_create_inventaris_table.php,"$table->id();",id,,
+2025_10_15_000001_create_inventaris_table.php,"$table->string('nama_inventaris');",string,nama_inventaris,
+2025_10_15_000001_create_inventaris_table.php,"$table->text('deskripsi')->nullable();",text,deskripsi,"nullable"
+2025_10_15_000001_create_inventaris_table.php,"$table->timestamps();",timestamps,,
+2025_10_14_000002_alter_status_peminjaman_length.php,"$table->string('status_peminjaman', 30)->default('menunggu')->change();",string,status_peminjaman,"length=30;default=menunggu;change"
+2025_10_14_000002_alter_status_peminjaman_length.php,"$table->string('status_peminjaman', 10)->default('m')->change();",string,status_peminjaman,"length=10;default=m;change"
+2025_10_14_000001_add_fields_to_peminjamen_table.php,"$table->string('devisi_unit')->nullable();",string,devisi_unit,"nullable"
+2025_10_14_000001_add_fields_to_peminjamen_table.php,"$table->string('merek')->nullable();",string,merek,"nullable"
+2025_10_14_000001_add_fields_to_peminjamen_table.php,"$table->string('status_peminjaman')->default('menunggu');",string,status_peminjaman,"default=menunggu"
+2025_10_14_000001_add_fields_to_peminjamen_table.php,"$table->string('kondisi_saat_dipinjam')->nullable();",string,kondisi_saat_dipinjam,"nullable"
+2025_10_14_000001_add_fields_to_peminjamen_table.php,"$table->text('catatan_khusus')->nullable();",text,catatan_khusus,"nullable"
+2025_10_14_000001_add_fields_to_peminjamen_table.php,"$table->string('approved_by')->nullable();",string,approved_by,"nullable"
+2025_10_14_000001_add_fields_to_peminjamen_table.php,"$table->timestamp('approved_at')->nullable();",timestamp,approved_at,"nullable"
+2025_10_13_000001_add_sumber_dana_to_barangs_table.php,"$table->enum('sumber_dana', ['anggaran_pemerintah', 'swadaya', 'donatur'])",enum,sumber_dana,"values=anggaran_pemerintah|swadaya|donatur"
+*** End Patch
